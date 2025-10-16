@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery - AV Repair Inc</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- W3.CSS framework -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li>
+          <a href="Index.html"
+            ><img src="Images/AV+Repair+Logo.webp" alt="Logo" class="logo"
+          /></a>
+        </li>
+        <li><a href="Index.html">HOME</a></li>
+        <li><a href="AboutUs.html">ABOUT US</a></li>
+        <li class="dropdown">
+          <div class="w3-dropdown-hover">
+            <button class="w3-button nav-button">SERVICES ▾</button>
+            <div class="w3-dropdown-content w3-bar-block">
+              <a href="CollisionBodyWork.html" class="w3-bar-item w3-button"
+                >Collision & Body Work</a
+              >
+              <a href="MechandTechService.html" class="w3-bar-item w3-button"
+                >Mechanical & Technical Services</a
+              >
+              <a href="Maintenance.html" class="w3-bar-item w3-button"
+                >Maintenance</a
+              >
+            </div>
+          </div>
+        </li>
+        <li><a href="OurWork.html">OUR WORK</a></li>
+        <li><a href="CarTalk.html">CAR TALK</a></li>
+      </ul>
+    </nav>
+
+    <!-- Header -->
+    <header class="w3-container w3-center w3-padding-64">
+      <h1>Our Work Gallery</h1>
+      <p class="w3-large">See the quality and craftsmanship we deliver</p>
+    </header>
+
+    <!-- Gallery Grid -->
+    <div class="w3-container w3-padding-32">
+      <div class="w3-row-padding">
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/gallery.webp"
+            alt="Auto Repair Work"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/gallery.webp')"
+          />
+          <h4>Professional Auto Repair</h4>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/gallery2.webp"
+            alt="Body Work"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/gallery2.webp')"
+          />
+          <h4>Expert Body Work</h4>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/gallery3.webp"
+            alt="Paint Services"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/gallery3.webp')"
+          />
+          <h4>Paint Services</h4>
+        </div>
+      </div>
+
+      <div class="w3-row-padding">
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/gallery4.webp"
+            alt="Collision Repair"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/gallery4.webp')"
+          />
+          <h4>Collision Repair</h4>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/gallery5.webp"
+            alt="Vehicle Maintenance"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/gallery5.webp')"
+          />
+          <h4>Vehicle Maintenance</h4>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/gallery6.webp"
+            alt="Custom Work"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/gallery6.webp')"
+          />
+          <h4>Custom Work</h4>
+        </div>
+      </div>
+
+      <div class="w3-row-padding">
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/gallery7.webp"
+            alt="Restoration Work"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/gallery7.webp')"
+          />
+          <h4>Restoration Work</h4>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/gallery8.webp"
+            alt="Quality Repairs"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/gallery8.webp')"
+          />
+          <h4>Quality Repairs</h4>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/paintwork-349852__340.webp"
+            alt="Paint Work"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/paintwork-349852__340.webp')"
+          />
+          <h4>Professional Paint Work</h4>
+        </div>
+      </div>
+
+      <div class="w3-row-padding">
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/OIP.webp"
+            alt="Diagnostic Services"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/OIP.webp')"
+          />
+          <h4>Diagnostic Services</h4>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/OIP (1).webp"
+            alt="Engine Work"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/OIP (1).webp')"
+          />
+          <h4>Engine Services</h4>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img
+            src="Images/download.webp"
+            alt="Shop Equipment"
+            class="w3-round w3-image w3-hover-opacity"
+            onclick="openModal('Images/download.webp')"
+          />
+          <h4>Modern Equipment</h4>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal for enlarged images -->
+    <div id="imageModal" class="w3-modal" onclick="closeModal()">
+      <div class="w3-modal-content w3-animate-zoom">
+        <img id="modalImage" class="w3-image" style="width: 100%" />
+        <span
+          class="w3-button w3-xxlarge w3-display-topright"
+          onclick="closeModal()"
+          >&times;</span
+        >
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="w3-container w3-padding-32 w3-center">
+      <p>&copy; 2025 AV Repair Inc. All Rights Reserved</p>
+      <p>2350 Turnpike St, North Andover, MA 01845 | (978) 975-0957</p>
+    </footer>
+
+    <script>
+      function openModal(imageSrc) {
+        document.getElementById("imageModal").style.display = "block";
+        document.getElementById("modalImage").src = imageSrc;
+      }
+
+      function closeModal() {
+        document.getElementById("imageModal").style.display = "none";
+      }
+    </script>
+  </body>
+</html>

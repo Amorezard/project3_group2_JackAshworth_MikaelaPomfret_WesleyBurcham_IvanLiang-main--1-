@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - AV Repair Inc</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- W3.CSS -->
+    <!-- W3.CSS framework -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html"
+            ><img src="Images/AV+Repair+Logo.webp" alt="Logo" class="logo"
+          /></a>
+        </li>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="aboutus.html" class="active">ABOUT US</a></li>
+        <li class="dropdown">
+          <div class="w3-dropdown-hover">
+            <button class="w3-button nav-button">SERVICES ▾</button>
+            <div class="w3-dropdown-content w3-bar-block">
+              <a href="collisionbodywork.html" class="w3-bar-item w3-button"
+                >Collision & Body Work</a
+              >
+              <a href="mechandtechservice.html" class="w3-bar-item w3-button"
+                >Mechanical & Technical Services</a
+              >
+              <a href="maintenance.html" class="w3-bar-item w3-button"
+                >Maintenance</a
+              >
+            </div>
+          </div>
+        </li>
+        <li><a href="ourwork.html">OUR WORK</a></li>
+        <li><a href="cartalk.html">CAR TALK</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="about-header">
+      <div class="w3-container">
+        <h1>Who We Are</h1>
+        <p>Veteran-Owned • Local • Trusted</p>
+        <div class="w3-row-padding">
+          <div class="w3-half">
+            <img
+              src="Images/groupphoto.jpg"
+              alt="Our Team"
+              class="team-image"
+            />
+          </div>
+          <div class="w3-half">
+            <img
+              src="Images/62e02ac1-1451-4e80-a778-e2cb8ee17435.png"
+              alt="AV Repair Workshop"
+              class="team-image"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Team Section -->
+    <section class="team-section">
+      <div class="w3-container">
+        <div class="team-grid">
+          <div class="team-card featured">
+            <h3>Jim Whitaker</h3>
+            <p class="role">Owner & Master Mechanic</p>
+            <p>
+              A proud U.S. Navy veteran who founded AV Repair Inc with a
+              mission: to bring honesty, skill, and community spirit into every
+              repair. With over 25 years of experience, Jim leads the shop with
+              dedication and care, ensuring every customer receives exceptional
+              service and quality workmanship.
+            </p>
+          </div>
+          <div class="team-card">
+            <h3>Ivan Liang</h3>
+            <p class="role">Chief Code Wrencher</p>
+            <p>
+              Handles the digital side of AV Repair — from the website to
+              diagnostic software integration. Expert in implementing
+              cutting-edge solutions for automotive diagnostics.
+            </p>
+          </div>
+          <div class="team-card">
+            <h3>Mikaela Pomfret</h3>
+            <p class="role">Engine Whisperer</p>
+            <p>
+              Specialist in diagnostics and performance tuning, making engines
+              run smoother than ever. Known for solving complex mechanical
+              challenges with precision.
+            </p>
+          </div>
+          <div class="team-card">
+            <h3>Jack Ashworth</h3>
+            <p class="role">Paint Surgeon</p>
+            <p>
+              Expert in bodywork and paint restoration, bringing cars back to
+              showroom shine. Masters the art of color matching and flawless
+              finish applications.
+            </p>
+          </div>
+          <div class="team-card">
+            <h3>Wesley Burcham</h3>
+            <p class="role">Suspension Sensei</p>
+            <p>
+              Focuses on suspension and frame work, ensuring every ride is safe
+              and smooth. Specializes in precision alignment and handling
+              optimization.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Our Team Section -->
+    <div class="w3-container w3-padding-64 w3-center">
+      <h2>Want to Join Our Team?</h2>
+      <p class="w3-large">
+        We're always looking for talented mechanics and technicians to join our
+        family.
+      </p>
+      <button
+        onclick="document.getElementById('joinTeamModal').style.display='block'"
+        class="w3-button w3-red w3-round-large w3-padding-large"
+      >
+        Join Our Team
+      </button>
+    </div>
+
+    <!-- Join Team Modal -->
+    <div id="joinTeamModal" class="w3-modal">
+      <div class="w3-modal-content w3-card-4 w3-animate-zoom modal-container">
+        <header class="w3-container w3-red modal-header">
+          <span
+            onclick="document.getElementById('joinTeamModal').style.display='none'"
+            class="w3-button w3-xlarge w3-display-topright"
+            >&times;</span
+          >
+          <h2>Join Our Team</h2>
+        </header>
+
+        <form class="w3-container" id="joinTeamForm">
+          <div class="w3-padding form-content">
+            <p>
+              <label><b>Full Name</b></label>
+              <input
+                class="w3-input w3-border"
+                type="text"
+                name="name"
+                required
+                placeholder="Enter your full name"
+                aria-label="Full name"
+              />
+            </p>
+            <p>
+              <label><b>Email</b></label>
+              <input
+                class="w3-input w3-border"
+                type="email"
+                name="email"
+                required
+                placeholder="Enter your email address"
+                aria-label="Email address"
+              />
+            </p>
+            <p>
+              <label><b>Phone</b></label>
+              <input
+                class="w3-input w3-border"
+                type="tel"
+                name="phone"
+                required
+                placeholder="Enter your phone number"
+                aria-label="Phone number"
+              />
+            </p>
+            <p>
+              <label><b>Position Interested In</b></label>
+              <select
+                class="w3-select w3-border"
+                name="position"
+                required
+                aria-label="Select position"
+              >
+                <option value="" disabled selected>Choose position</option>
+                <option value="mechanic">Mechanic</option>
+                <option value="technician">Technician</option>
+                <option value="bodywork">Body Work Specialist</option>
+                <option value="other">Other</option>
+              </select>
+            </p>
+            <p>
+              <label><b>Experience Level</b></label>
+              <select
+                class="w3-select w3-border"
+                name="experience"
+                required
+                aria-label="Select experience level"
+              >
+                <option value="" disabled selected>
+                  Select experience level
+                </option>
+                <option value="entry">Entry Level (0-2 years)</option>
+                <option value="intermediate">Intermediate (2-5 years)</option>
+                <option value="experienced">Experienced (5+ years)</option>
+                <option value="master">Master Technician (10+ years)</option>
+              </select>
+            </p>
+            <p>
+              <label><b>Upload Resume (PDF, DOC, DOCX)</b></label>
+              <input
+                class="w3-input w3-border"
+                type="file"
+                name="resume"
+                accept=".pdf,.doc,.docx"
+                aria-label="Upload resume"
+              />
+            </p>
+            <p>
+              <label><b>Tell us about yourself</b></label>
+              <textarea
+                class="w3-input w3-border"
+                name="comments"
+                rows="3"
+                placeholder="Share your experience and why you'd like to join our team"
+              ></textarea>
+            </p>
+            <button
+              class="w3-button w3-red w3-padding submit-btn"
+              type="submit"
+            >
+              Submit Application
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="w3-container w3-padding-32 w3-center">
+      <p>&copy; 2025 AV Repair Inc. All Rights Reserved</p>
+      <p>2350 Turnpike St, North Andover, MA 01845 | (978) 975-0957</p>
+      <div class="social-links">
+        <a
+          href="https://www.avrepairinc.com/"
+          class="w3-text-red"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa fa-globe"></i> Visit Our Website
+        </a>
+        <span class="w3-padding">|</span>
+        <a
+          href="https://www.facebook.com/groups/1889685858011404/"
+          class="w3-text-red"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fab fa-facebook"></i> Follow Us on Facebook
+        </a>
+      </div>
+    </footer>
+
+    <script>
+      // Handle form submission
+      document
+        .getElementById("joinTeamForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert(
+            "Thank you for your interest in joining our team! We will review your application and contact you soon."
+          );
+          document.getElementById("joinTeamModal").style.display = "none";
+          this.reset();
+        });
+
+      // Close modal when clicking outside
+      window.onclick = function (event) {
+        var modal = document.getElementById("joinTeamModal");
+        if (event.target == modal) {
+          modal.style.display = "none";
+        }
+      };
+    </script>
+  </body>
+</html>

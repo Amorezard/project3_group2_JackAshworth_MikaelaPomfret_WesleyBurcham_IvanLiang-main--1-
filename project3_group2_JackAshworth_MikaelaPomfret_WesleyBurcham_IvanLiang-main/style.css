@@ -1,0 +1,812 @@
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap");
+
+.schedule-btn {
+  display: inline-block;
+  background-color: #dc3545;
+  color: white;
+  padding: 12px 30px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  margin: 20px 0;
+  transition: background-color 0.3s ease;
+}
+
+.schedule-btn:hover {
+  background-color: #c82333;
+}
+
+.text-center {
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans", sans-serif;
+  background: #faf9f6;
+  color: #333;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Navigation Bar */
+nav {
+  background: #434748;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+
+nav li {
+  margin: 0;
+}
+
+nav a,
+.nav-button {
+  display: block;
+  padding: 15px 20px;
+  color: #fff;
+  text-decoration: none;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+nav a:hover,
+.nav-button:hover {
+  text-decoration: underline;
+}
+
+/* Logo styling */
+nav img.logo {
+  height: 40px;
+  width: auto;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* Override W3 default button */
+.w3-button {
+  background: none !important;
+  color: #fff !important;
+  border: none !important;
+  box-shadow: none !important;
+  font-family: "Quicksand", sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  padding: 15px 20px !important;
+}
+
+.w3-button:hover {
+  background: none !important;
+  text-decoration: underline;
+}
+
+/* Dropdown content styling */
+.w3-dropdown-content {
+  background: #434748 !important;
+  min-width: 220px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+.w3-dropdown-hover {
+  background: none !important;
+}
+
+.w3-dropdown-content a {
+  color: #fff !important;
+  text-align: left;
+  padding: 10px 16px !important;
+  text-decoration: none;
+}
+
+.w3-dropdown-content a:hover {
+  background: #555 !important;
+  text-decoration: none;
+}
+
+/* Image rotation under nav bar */
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.carousel-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+/* Services Section */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Modifier: force a 2-column layout (useful for pages that should show 2x2 cards)
+   Falls back to single column on small screens. */
+.services-grid--two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 760px) {
+  .services-grid--two {
+    grid-template-columns: 1fr;
+  }
+}
+
+.service-card {
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  text-align: left;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card h2 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Contact Card */
+.contact-card {
+  max-width: 1000px;
+  margin: 50px auto;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card h3 {
+  font-family: "Quicksand", sans-serif;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.w3-col {
+  padding: 25px;
+}
+
+/* Service Header Images */
+.service-header-image {
+  width: 100%;
+  max-width: 1200px;
+  height: 400px;
+  object-fit: cover;
+  margin-bottom: 30px;
+}
+
+.service-header {
+  padding: 40px 0;
+  background: #faf9f6;
+}
+
+.service-header h2 {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  color: #333;
+}
+
+.service-header p {
+  font-family: "Open Sans", sans-serif;
+  color: #555;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 600px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  color: white;
+  box-sizing: border-box;
+}
+
+.hero-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-image:first-child {
+  opacity: 1;
+}
+
+.hero-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  padding: 0;
+  margin: 0;
+}
+
+/* Service Boxes and Images */
+.service-box {
+  background: white;
+  padding: 20px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  height: 100%;
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+}
+
+.service-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.service-icon {
+  font-size: 48px;
+  margin: 20px 0;
+}
+
+/* Business Hours and Contact */
+.w3-card {
+  transition: transform 0.3s ease;
+}
+
+.w3-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Social Links */
+.social-links {
+  margin-top: 20px;
+}
+
+.social-links a {
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+  font-size: 16px;
+}
+
+.social-links a:hover {
+  opacity: 0.8;
+}
+
+/* Review Section */
+.review-section {
+  background: #fff;
+  padding: 40px 20px;
+}
+
+.review-cta {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.review-cta .stars {
+  color: #ffd700;
+  font-size: 24px;
+  margin: 15px 0;
+}
+
+.yelp-review-btn {
+  display: inline-block;
+  background-color: #d32323;
+  color: white;
+  padding: 12px 30px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  margin: 20px 0;
+  transition: background-color 0.3s ease;
+}
+
+.yelp-review-btn:hover {
+  background-color: #af1d1d;
+}
+
+/* Why Choose Us Cards */
+.feature-card {
+  transition: transform 0.3s ease;
+  height: 100%;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Call to Action Section */
+.cta-section {
+  background-color: #f5f5f5;
+  padding: 60px 0;
+}
+
+/* Service Request Page Styles */
+.service-hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("Images/OIP.webp");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  margin-bottom: 20px;
+}
+
+.appointment-content {
+  max-width: 900px !important;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.appointment-form {
+  background: #fff;
+  margin: 0 auto;
+  padding: 40px !important;
+}
+
+.appointment-form h2 {
+  color: #333;
+  font-family: "Quicksand", sans-serif;
+  margin-bottom: 40px;
+  font-size: 2.2em;
+}
+
+.appointment-form h3 {
+  color: #555;
+  font-family: "Quicksand", sans-serif;
+  font-size: 1.3em;
+  margin: 25px 0 20px 0;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #eee;
+}
+
+.appointment-form label {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.appointment-form .w3-input,
+.appointment-form .w3-select {
+  margin-bottom: 20px;
+  padding: 12px;
+}
+
+.appointment-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.appointment-form .w3-section {
+  margin: 30px 0;
+}
+
+/* Success Message Styles */
+.success-message {
+  display: none;
+  text-align: center;
+  padding: 40px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.success-message i {
+  font-size: 60px;
+  color: #4caf50;
+  margin-bottom: 20px;
+}
+
+.success-message h2 {
+  color: #333;
+  margin: 20px 0;
+  font-family: "Quicksand", sans-serif;
+}
+
+.success-message .w3-button {
+  margin: 10px;
+}
+
+/* Show success message when form is submitted */
+.show-success {
+  display: block !important;
+}
+
+/* Footer */
+/* Gallery Styles */
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background: #fff;
+  padding: 10px;
+}
+
+.gallery-img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 4px;
+  transition: transform 0.3s ease;
+  display: block;
+}
+
+.gallery-img:hover {
+  transform: scale(1.03);
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* Testimonials Section */
+.testimonials-section {
+  background: #f5f5f5;
+  padding: 60px 0;
+  margin-top: 40px;
+}
+
+.testimonials-grid {
+  margin-top: 40px;
+}
+
+.testimonial-card {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  margin: 20px 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.testimonial-text {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.testimonial-author {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.testimonial-rating {
+  color: #ffd700;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.expertise-text {
+  line-height: 1.8;
+  color: #444;
+  text-align: center;
+}
+
+/* Join Team Form */
+.join-team-section {
+  background: #f5f5f5;
+  padding: 60px 0;
+  margin-top: 40px;
+}
+
+.join-team-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.join-team-form input[type="text"],
+.join-team-form input[type="email"],
+.join-team-form input[type="tel"],
+.join-team-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.join-team-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.join-team-form label {
+  font-weight: 600;
+  color: #444;
+  display: block;
+  margin-top: 15px;
+}
+
+.file-upload {
+  margin: 20px 0;
+}
+
+.file-upload label {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.file-upload label:hover {
+  background: #e0e0e0;
+}
+
+.file-upload input[type="file"] {
+  display: none;
+}
+
+.join-team-form .submit-btn {
+  background-color: #dc3545;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.join-team-form .submit-btn:hover {
+  background-color: #c82333;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 15% auto;
+  padding: 40px;
+  border-radius: 8px;
+  max-width: 600px;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: #dc3545;
+}
+
+/* About Us Page Styles */
+.about-header {
+  background: #434748;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about-header h1 {
+  font-family: "Quicksand", sans-serif;
+  font-size: 2.5em;
+  margin: 0;
+  margin-bottom: 20px;
+}
+
+.about-header p {
+  font-size: 1.2em;
+  margin: 0;
+}
+
+.about-header .team-image {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 12px;
+  margin: 30px auto 0;
+  display: block;
+}
+
+.team-section {
+  padding: 60px 20px;
+  background: #f5f5f5;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.team-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.team-card.featured {
+  grid-column: 1 / -1;
+  background: linear-gradient(to right bottom, #f8f9fa, #fff);
+  border: 1px solid #eee;
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.team-card.featured h3 {
+  font-size: 1.8em;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+.team-card.featured .role {
+  font-size: 1.2em;
+  color: #dc3545;
+  margin-bottom: 20px;
+}
+
+.team-card.featured p {
+  font-size: 1.1em;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+  font-family: "Quicksand", sans-serif;
+}
+
+.team-card .role {
+  color: #666;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.team-card p {
+  color: #444;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-header {
+    padding: 40px 20px;
+  }
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  color: #fafafa;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+}
